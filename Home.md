@@ -1,0 +1,1 @@
+Welcome to the Trir's Script Pack wiki! I most likely will have every well known exploit script on here and some that are not well known. Also, some of these scripts will be not as popular but still work. If you would like to add or you own a script and you want it removed, dm me on Discord, Trir#6969.
